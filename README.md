@@ -16,7 +16,7 @@ The experiment uses 13 features and a three-class XGBoost model. It runs on synt
 
 | Project | Engineering question | Implementation |
 | --- | --- | --- |
+| [EEG Task Classification](https://github.com/KaunJayant/eeg-task-classification) | How well do models generalize to a new participant? | Compare pooled scores with participant-held-out scores and [replay six checkpoints](https://github.com/KaunJayant/eeg-task-classification/blob/main/predict.py) on CPU. |
 | [NSE Volatility Scanner](https://github.com/KaunJayant/nse-scanner) | Why did a stock rank highly? | [Trace the score](https://github.com/KaunJayant/nse-scanner/blob/HEAD/backend/scorer.py) through volatility, price gaps, volume spikes and news impact. |
-| [Distributed Job Scheduler](https://github.com/KaunJayant/CodityAssignment) | What happens after an API accepts a job? | [Follow the worker](https://github.com/KaunJayant/CodityAssignment/blob/HEAD/backend/worker.py) through simulated execution, heartbeats and retries in this coding assignment. |
 
 I’m interested in AI/ML developer roles where I can work on model evaluation, data pipelines and the APIs that connect them to applications.
